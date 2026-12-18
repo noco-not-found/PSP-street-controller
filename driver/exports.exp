@@ -1,0 +1,18 @@
+PSP_BEGIN_EXPORTS
+
+PSP_EXPORT_START(syslib, 0, 0x8000)
+PSP_EXPORT_FUNC(module_start)
+PSP_EXPORT_FUNC(module_stop)
+PSP_EXPORT_VAR(module_info)
+PSP_EXPORT_END
+
+# Called by the app, as system calls.
+PSP_EXPORT_START(padusb, 0, 0x4001)
+PSP_EXPORT_FUNC(padStart)
+PSP_EXPORT_FUNC(padStop)
+PSP_EXPORT_FUNC(padGetStatus)
+PSP_EXPORT_FUNC(padGetEvents)
+PSP_EXPORT_FUNC(padSetBacklight)
+PSP_EXPORT_END
+
+PSP_END_EXPORTS
